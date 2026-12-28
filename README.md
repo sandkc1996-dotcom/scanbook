@@ -4,7 +4,9 @@ A phone-first log for radiologists. Tap the USG, CT and MRI scans you did, see y
 
 Plain HTML, CSS and JavaScript on GitHub Pages. Logins and data are in Firebase (free plan, no card). There is no build step.
 
-## Put it live
+Live: https://sandkc1996-dotcom.github.io/scanbook/
+
+## Setup (already done for this repository; repeat only for a copy)
 
 **1. GitHub**
 

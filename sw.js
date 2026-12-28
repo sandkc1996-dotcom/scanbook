@@ -1,5 +1,5 @@
 // Change this whenever any file changes, otherwise phones keep the old copy.
-const VERSION = 'scanbook-1';
+const VERSION = 'scanbook-2';
 const FILES = ['./', 'app.css', 'js/app.js', 'js/store.js', 'js/calc.js', 'js/scans.js', 'js/sync.js',
   'vendor/firebase.js', 'fonts/schibsted.woff2', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png'];
 
